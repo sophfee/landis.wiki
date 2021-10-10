@@ -1,7 +1,7 @@
-# Vendors
+# What are Vendors?
 Vendors are simply NPCs that execute code when you use (E) on them, though, landis includes it's own subclasses, such as Merchants.
 
-#How-To
+# How do I make one?
 ```lua
 local VENDOR = landis.lib.CreateVendorTable() -- This is needed so you have all the default properties
 
