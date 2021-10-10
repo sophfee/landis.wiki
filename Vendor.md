@@ -2,7 +2,7 @@
 Vendors are simply NPCs that execute code when you use (E) on them, though, landis includes it's own subclasses, such as Merchants.
 
 #How-To
-`
+```
 local VENDOR = landis.lib.CreateVendorTable() -- This is needed so you have all the default properties
 
 VENDOR.UniqueID    = "example_vendor"
@@ -28,4 +28,4 @@ VENDOR.Model.Bodygroup[5] = 1
 
 VENDOR.Panel = "VendorPanel" -- The VGUI Component you want to open when using the vendor.
 
-landis.lib.RegisterVendor( VENDOR )`
+landis.lib.RegisterVendor( VENDOR )```
