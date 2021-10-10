@@ -1,4 +1,4 @@
-#Vendors
+# Vendors
 Vendors are simply NPCs that execute code when you use (E) on them, though, landis includes it's own subclasses, such as Merchants.
 
 #How-To
