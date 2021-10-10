@@ -30,3 +30,7 @@ VENDOR.Panel = "VendorPanel" -- The VGUI Component you want to open when using t
 
 landis.lib.RegisterVendor( VENDOR )
 ```
+This created a basic Vendor that just opens a blank `DFrame` whenever you press E. All Panels opened by the Vendor system should inherit VendorPanel, otherwise, the vendor system could break.
+
+# Merchants
+Merchants are still being developed, however, when finished: they will be NPCs that can buy and sell items by using a very simple table. This section will be updated as this system is being created.
