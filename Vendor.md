@@ -1,6 +1,20 @@
 # What are Vendors?
 Vendors are simply NPCs that execute code when you use (E) on them, though, landis includes it's own subclasses, such as Merchants.
 
+# Fields
+* `String` UniqueID - A unique identifier for the Vendor.
+* `String` Behavior - The way a Vendor performs.
+* `String` DisplayName - What appears when you hover over a Vendor.
+* `String` Description - Text displayed under the DisplayName.
+* `String` Panel - The VGUI Component used by the Vendor.
+* `Table` Model - The details for the model used.
+
+# Model Fields
+These are all the fields under the "Model" table.
+* `String` Path - The path to the model you want to use.
+* `Integer` Skin - The index of the skin of the model you want to use.
+* `Table` Bodygroup - Specify the Bodygroups by using the table index and value to set a Bodygroup for the Vendor.
+
 # How do I make one?
 ```lua
 local VENDOR = landis.lib.CreateVendorTable() -- This is needed so you have all the default properties
