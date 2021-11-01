@@ -17,8 +17,7 @@ This hook is used to determine what custom HUD elements we should draw. Defaults
 ## `SCHEMA:ShowRankInChat( Player ply, string rank )`
 
 ### Parameters
-`Player` **ply** - The player we are checking.
-
+`Player` **ply** - The player we are checking.  
 `string` **rank** - The UserGroup of the player.
 
 ### Returns
