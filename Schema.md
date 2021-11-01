@@ -18,6 +18,7 @@ This hook is used to determine what custom HUD elements we should draw. Defaults
 
 ### Parameters
 `Entity` **ply** - The player we are checking.
+
 `string` **rank** - The UserGroup of the player.
 
 ### Returns
