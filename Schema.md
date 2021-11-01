@@ -13,3 +13,15 @@ A schema is a gamemode created using the Landis framework. A schema is used to c
 
 ### Description
 This hook is used to determine what custom HUD elements we should draw. Defaults are: `Crosshair`, `Health`, `Armor`, and `Ammo`
+
+## `SCHEMA:ShowRankInChat( Entity ply, string rank )`
+
+### Parameters
+`Entity` **ply** - The player we are checking.
+`string` **rank** - The UserGroup of the player.
+
+### Returns
+`boolean` **show** - Do you want to show this rank in chat?
+
+### Description
+This hook is used to determine who's rank should appear in the chat, by default it shows all ranks in the chat.
